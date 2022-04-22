@@ -1,4 +1,4 @@
-### I. Firing up the `weapons-detector-yolo` service
+## I. Firing up the `weapons-detector-yolo` service
 
 1. Ensure you're in the `main` branch of `Weapons-Detector-WUPHF`:
 > git checkout main
@@ -26,7 +26,7 @@
 
 <br><br>
 
-### II. Firing up `kafka` and `wuphf-notification-sender` services:
+## II. Firing up `kafka` and `wuphf-notification-sender` services:
 
 1. Switch into the Git branch called `wuphf-notification-sender`:
 > git checkout wuphf-notification-sender
@@ -56,11 +56,11 @@
 
 
 <br><br>
-### III. At the end you should have 3 command-line windows open indicating the Docker-containers are up successfully.
+## III. At the end you should have 3 command-line windows open indicating the Docker-containers are up successfully.
 
 <br><br>
 
-### IV. Exploring the website:
+## IV. Exploring the website:
 
 1. Navigate to [localhost:5009](http://localhost:5009/detect-weapons) and start experimenting!
 
