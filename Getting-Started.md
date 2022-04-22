@@ -23,5 +23,5 @@
 <li>Start the <code>weapons-detector</code> Dockerized application.</li>
 <code>> start-app.sh</code>
 </ol>
-![Setting-up-first-service](https://user-images.githubusercontent.com/32123572/164579395-330847ef-6e15-4774-a035-5fc46f7e53a9.gif)
+![Setting-up-first-service](https://github.com/vikrantdeshpande09876/Weapons-Detector-WUPHF/tree/main/Documentation/Setting-up-first-service.gif)
 
