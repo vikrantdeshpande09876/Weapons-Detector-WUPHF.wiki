@@ -22,7 +22,7 @@
 3. Start the `weapons-detector` Dockerized application.
 `> start-app.sh`
 
-![Setting-up-first-service](https://github.com/vikrantdeshpande09876/Weapons-Detector-WUPHF/tree/main/Documentation/Screenshots/Setting-up-first-service.gif)
+![Setting-up-first-service](https://user-images.githubusercontent.com/32123572/164583004-d9985f0d-e650-4817-8020-7d1d325584ed.gif)
 
 <br><br>
 
@@ -52,7 +52,8 @@
 `> start-app.sh`
 
 
-![Setting-up-second-service-and-kafka](https://github.com/vikrantdeshpande09876/Weapons-Detector-WUPHF/tree/main/Documentation/Screenshots/Setting-up-second-service-and-kafka.gif)
+
+
 
 <br><br>
 ### At the end you should have 3 command-line windows open indicating the Docker-containers are up successfully.
@@ -62,4 +63,5 @@
 
 1. Navigate to `localhost:5009` and start experimenting!
 
-![Navigation-and-exploring](https://github.com/vikrantdeshpande09876/Weapons-Detector-WUPHF/tree/main/Documentation/Screenshots/Navigation-and-exploring.gif)
+![Navigation-and-exploring](https://user-images.githubusercontent.com/32123572/164582937-1305c985-d2ee-423a-8347-75ba8eeefa58.gif)
+
