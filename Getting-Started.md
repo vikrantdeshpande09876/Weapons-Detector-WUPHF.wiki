@@ -51,7 +51,7 @@
 4. Start the `wuphf-notification-sender` Docker container:
 `> start-app.sh`
 
-
+![Setting-up-second-service-and-kafka](https://user-images.githubusercontent.com/32123572/164583131-00eef315-b10f-4a34-93d2-f9153da951b9.gif)
 
 
 
