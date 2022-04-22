@@ -62,4 +62,4 @@
 <ol>
 <li>Navigate to <code>localhost:5009</code> and start experimenting!</li>
 </ol>
-![Setting-up-second-service-and-kafka](https://github.com/vikrantdeshpande09876/Weapons-Detector-WUPHF/tree/main/Documentation/Screenshots/Setting-up-second-service-and-kafka.gif)
+![Navigation-and-exploring](https://github.com/vikrantdeshpande09876/Weapons-Detector-WUPHF/tree/main/Documentation/Screenshots/Navigation-and-exploring.gif)
