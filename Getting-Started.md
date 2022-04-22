@@ -1,7 +1,7 @@
 ### Firing up the `weapons-detector-yolo` service
 
 1. Ensure you're in the `main` branch of `Weapons-Detector-WUPHF`:
-`> git checkout main`
+> git checkout main
 
 2. Configure your environment parameters in the current directory as a `.env` file:
 
@@ -20,7 +20,7 @@
 `GROUP_ID='test-consumer-group'`
 
 3. Start the `weapons-detector` Dockerized application.
-`> start-app.sh`
+> start-app.sh
 
 ![Setting-up-first-service](https://user-images.githubusercontent.com/32123572/164583004-d9985f0d-e650-4817-8020-7d1d325584ed.gif)
 
@@ -29,10 +29,10 @@
 ### Firing up `kafka` and `wuphf-notification-sender` service
 
 1. Switch into the Git branch called `wuphf-notification-sender`:
-`> git checkout wuphf-notification-sender`
+> git checkout wuphf-notification-sender
 
 2. Start the `kafka` Docker container (it already contains `zookeeper` as a dependency so should run fine):
-`> /kafka-dockerized/start-kafka.sh`
+> /kafka-dockerized/start-kafka.sh
 
 3. Configure your environment parameters in the current directory as a `.env` file:
 
@@ -49,7 +49,7 @@
 `RECEIVER_EMAIL='vikdeshp@iu.edu'`
 
 4. Start the `wuphf-notification-sender` Docker container:
-`> start-app.sh`
+> start-app.sh
 
 ![Setting-up-second-service-and-kafka](https://user-images.githubusercontent.com/32123572/164583131-00eef315-b10f-4a34-93d2-f9153da951b9.gif)
 
@@ -61,7 +61,7 @@
 <br><br>
 ### Exploring the website
 
-1. Navigate to `localhost:5009` and start experimenting!
+1. Navigate to [localhost:5009](http://localhost:5009/detect-weapons) and start experimenting!
 
 ![Navigation-and-exploring](https://user-images.githubusercontent.com/32123572/164582937-1305c985-d2ee-423a-8347-75ba8eeefa58.gif)
 
