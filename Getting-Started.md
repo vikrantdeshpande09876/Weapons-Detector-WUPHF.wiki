@@ -56,3 +56,5 @@
 </ol>
 ![Setting-up-second-service-and-kafka](https://github.com/vikrantdeshpande09876/Weapons-Detector-WUPHF/tree/main/Documentation/Setting-up-second-service-and-kafka.gif)
 
+
+At the end you should have 3 command-line windows open indicating the Docker-containers are up successfully.
