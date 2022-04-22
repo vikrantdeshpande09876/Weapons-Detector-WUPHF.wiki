@@ -1,57 +1,57 @@
 ### Firing up the `weapons-detector-yolo` service
-<ol>
-<li>Ensure you're in the <code>main</code> branch of <code>Weapons-Detector-WUPHF</code>:</li>
-<code>> git checkout main</code>
 
-<li>Configure your environment parameters in the current directory as a <code>.env</code> file:</li>
+1. Ensure you're in the `main` branch of `Weapons-Detector-WUPHF`:
+`> git checkout main`
 
-<code>DEBUG=False</code>
+2. Configure your environment parameters in the current directory as a `.env` file:
 
-<code>SECRET_KEY='vikrantsecretkey'</code>
+`DEBUG=False`
 
-<code>FLASK_HOST='0.0.0.0'</code>
+`SECRET_KEY='vikrantsecretkey'`
 
-<code>FLASK_PORT='5009'</code>
+`FLASK_HOST='0.0.0.0'`
 
-<code>KAFKA_SERVER='kafka:9093'</code>
+`FLASK_PORT='5009'`
 
-<code>RESPONSE_TOPIC='REPORT_WEAPONS'</code>
+`KAFKA_SERVER='kafka:9093'`
 
-<code>GROUP_ID='test-consumer-group'</code>
+`RESPONSE_TOPIC='REPORT_WEAPONS'`
 
-<li>Start the <code>weapons-detector</code> Dockerized application.</li>
-<code>> start-app.sh</code>
-</ol>
+`GROUP_ID='test-consumer-group'`
+
+3. Start the `weapons-detector` Dockerized application.
+`> start-app.sh`
+
 ![Setting-up-first-service](https://github.com/vikrantdeshpande09876/Weapons-Detector-WUPHF/tree/main/Documentation/Screenshots/Setting-up-first-service.gif)
 
 <br><br>
 
 ### Firing up `kafka` and `wuphf-notification-sender` service
-<ol>
-<li>Switch into the Git branch called <code>wuphf-notification-sender</code>:</li>
-<code>> git checkout wuphf-notification-sender</code>
 
-<li>Start the <code>kafka</code> Docker container (it already contains <code>zookeeper</code> as a dependency so should run fine):</li>
-<code>> /kafka-dockerized/start-kafka.sh</code>
+1. Switch into the Git branch called `wuphf-notification-sender`:
+`> git checkout wuphf-notification-sender`
 
-<li>Configure your environment parameters in the current directory as a <code>.env</code> file:</li>
+2. Start the `kafka` Docker container (it already contains `zookeeper` as a dependency so should run fine):
+`> /kafka-dockerized/start-kafka.sh`
 
-<code>KAFKA_SERVER='kafka:9093'</code>
+3. Configure your environment parameters in the current directory as a `.env` file:
 
-<code>REQUEST_TOPIC='REPORT_WEAPONS'</code>
+`KAFKA_SERVER='kafka:9093'`
 
-<code>GROUP_ID='test-consumer-group'</code>
+`REQUEST_TOPIC='REPORT_WEAPONS'`
 
-<code>SENDER_EMAIL='***your_outlook_email_address***'</code>
+`GROUP_ID='test-consumer-group'`
 
-<code>SENDER_PASSWORD='***your_outlook_email_password***'</code>
+`SENDER_EMAIL='***your_outlook_email_address***'`
 
-<code>RECEIVER_EMAIL='vikdeshp@iu.edu'</code>
+`SENDER_PASSWORD='***your_outlook_email_password***'`
 
-<li>Start the <code>wuphf-notification-sender</code> Docker container:</li>
-<code>> start-app.sh</code>
+`RECEIVER_EMAIL='vikdeshp@iu.edu'`
 
-</ol>
+4. Start the `wuphf-notification-sender` Docker container:
+`> start-app.sh`
+
+
 ![Setting-up-second-service-and-kafka](https://github.com/vikrantdeshpande09876/Weapons-Detector-WUPHF/tree/main/Documentation/Screenshots/Setting-up-second-service-and-kafka.gif)
 
 <br><br>
@@ -59,7 +59,7 @@
 
 <br><br>
 ### Exploring the website
-<ol>
-<li>Navigate to <code>localhost:5009</code> and start experimenting!</li>
-</ol>
+
+1. Navigate to `localhost:5009` and start experimenting!
+
 ![Navigation-and-exploring](https://github.com/vikrantdeshpande09876/Weapons-Detector-WUPHF/tree/main/Documentation/Screenshots/Navigation-and-exploring.gif)
